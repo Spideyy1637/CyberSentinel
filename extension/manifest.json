@@ -7,7 +7,7 @@
     "contextMenus"
   ],
   "host_permissions": [
-    "http://localhost:3000/*"
+    "https://cybersentinel-api-vj49.onrender.com/*"
   ],
   "background": {
     "service_worker": "background.js"
