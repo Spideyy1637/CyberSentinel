@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "CyberSentinel Phishing Scanner",
+  "version": "1.0.0",
+  "description": "Personal-use URL phishing scanner powered by the CyberSentinel API Gateway.",
+  "permissions": [
+    "contextMenus"
+  ],
+  "host_permissions": [
+    "http://localhost:3000/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "CyberSentinel"
+  }
+}

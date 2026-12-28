@@ -1,0 +1,12 @@
+{
+  "name": "cybersentinel",
+  "version": "1.0.0",
+  "description": "A complete phishing detection system built with a microservices architecture. It uses a React frontend, a Node.js API Gateway, and a Python Flask ML Service to analyze URLs and predict whether they are safe, suspicious, or dangerous.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
