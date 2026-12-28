@@ -22,8 +22,12 @@ import {
 import FeatureChart from './components/FeatureChart';
 import './index.css';
 
-const API_URL = 'http://localhost:3000/api/analyze';
-const HISTORY_URL = 'http://localhost:3000/api/history';
+const API_BASE_URL = (
+    import.meta.env.VITE_API_BASE_URL || 'http://localhost:3000'
+).replace(/\/$/, '');
+
+const API_URL = `${API_BASE_URL}/api/analyze`;
+const HISTORY_URL = `${API_BASE_URL}/api/history`;
 
 // ── Semantic Status Meta ──────────────────────────────────────────────
 const STATUS_META = {
